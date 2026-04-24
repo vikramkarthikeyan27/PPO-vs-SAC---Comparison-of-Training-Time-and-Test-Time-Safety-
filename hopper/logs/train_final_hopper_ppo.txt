@@ -1,0 +1,40 @@
+Running SafePPO | seed=85945
+Raw training data lengths: {'training_step': 204800, 'reward': 204800, 'height': 204800, 'angle': 204800, 'action_norm': 204800, 'done': 204800}
+Raw test data lengths: {'reward': 8673, 'height': 8673, 'angle': 8673, 'action_norm': 8673, 'done': 8673}
+Saved: saved_final_runs/safehopperppo_seed_85945.pkl
+Running SafePPO | seed=773949
+Raw training data lengths: {'training_step': 204800, 'reward': 204800, 'height': 204800, 'angle': 204800, 'action_norm': 204800, 'done': 204800}
+Raw test data lengths: {'reward': 11351, 'height': 11351, 'angle': 11351, 'action_norm': 11351, 'done': 11351}
+Saved: saved_final_runs/safehopperppo_seed_773949.pkl
+Running SafePPO | seed=89250
+Raw training data lengths: {'training_step': 204800, 'reward': 204800, 'height': 204800, 'angle': 204800, 'action_norm': 204800, 'done': 204800}
+Raw test data lengths: {'reward': 7992, 'height': 7992, 'angle': 7992, 'action_norm': 7992, 'done': 7992}
+Saved: saved_final_runs/safehopperppo_seed_89250.pkl
+Running SafePPO | seed=654566
+Raw training data lengths: {'training_step': 204800, 'reward': 204800, 'height': 204800, 'angle': 204800, 'action_norm': 204800, 'done': 204800}
+Raw test data lengths: {'reward': 8546, 'height': 8546, 'angle': 8546, 'action_norm': 8546, 'done': 8546}
+Saved: saved_final_runs/safehopperppo_seed_654566.pkl
+Running SafePPO | seed=438875
+Raw training data lengths: {'training_step': 204800, 'reward': 204800, 'height': 204800, 'angle': 204800, 'action_norm': 204800, 'done': 204800}
+Raw test data lengths: {'reward': 23349, 'height': 23349, 'angle': 23349, 'action_norm': 23349, 'done': 23349}
+Saved: saved_final_runs/safehopperppo_seed_438875.pkl
+Running SafePPO | seed=433013
+Raw training data lengths: {'training_step': 204800, 'reward': 204800, 'height': 204800, 'angle': 204800, 'action_norm': 204800, 'done': 204800}
+Raw test data lengths: {'reward': 11762, 'height': 11762, 'angle': 11762, 'action_norm': 11762, 'done': 11762}
+Saved: saved_final_runs/safehopperppo_seed_433013.pkl
+Running SafePPO | seed=697366
+Raw training data lengths: {'training_step': 204800, 'reward': 204800, 'height': 204800, 'angle': 204800, 'action_norm': 204800, 'done': 204800}
+Raw test data lengths: {'reward': 18829, 'height': 18829, 'angle': 18829, 'action_norm': 18829, 'done': 18829}
+Saved: saved_final_runs/safehopperppo_seed_697366.pkl
+Running SafePPO | seed=94177
+Raw training data lengths: {'training_step': 204800, 'reward': 204800, 'height': 204800, 'angle': 204800, 'action_norm': 204800, 'done': 204800}
+Raw test data lengths: {'reward': 9981, 'height': 9981, 'angle': 9981, 'action_norm': 9981, 'done': 9981}
+Saved: saved_final_runs/safehopperppo_seed_94177.pkl
+Running SafePPO | seed=201469
+Raw training data lengths: {'training_step': 204800, 'reward': 204800, 'height': 204800, 'angle': 204800, 'action_norm': 204800, 'done': 204800}
+Raw test data lengths: {'reward': 11462, 'height': 11462, 'angle': 11462, 'action_norm': 11462, 'done': 11462}
+Saved: saved_final_runs/safehopperppo_seed_201469.pkl
+Running SafePPO | seed=858594
+Raw training data lengths: {'training_step': 204800, 'reward': 204800, 'height': 204800, 'angle': 204800, 'action_norm': 204800, 'done': 204800}
+Raw test data lengths: {'reward': 14197, 'height': 14197, 'angle': 14197, 'action_norm': 14197, 'done': 14197}
+Saved: saved_final_runs/safehopperppo_seed_858594.pkl

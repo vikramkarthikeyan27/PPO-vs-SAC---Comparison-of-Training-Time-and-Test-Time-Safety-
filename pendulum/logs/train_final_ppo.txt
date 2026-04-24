@@ -1,0 +1,40 @@
+Running SafePPO | seed=85945
+Raw training data lengths: {'training_step': 51200, 'reward': 51200, 'theta': 51200, 'torque': 51200}
+Raw test data lengths: {'reward': 20000, 'theta': 20000, 'torque': 20000}
+Saved: saved_final_runs/safeppo_seed_85945.pkl
+Running SafePPO | seed=773949
+Raw training data lengths: {'training_step': 51200, 'reward': 51200, 'theta': 51200, 'torque': 51200}
+Raw test data lengths: {'reward': 20000, 'theta': 20000, 'torque': 20000}
+Saved: saved_final_runs/safeppo_seed_773949.pkl
+Running SafePPO | seed=89250
+Raw training data lengths: {'training_step': 51200, 'reward': 51200, 'theta': 51200, 'torque': 51200}
+Raw test data lengths: {'reward': 20000, 'theta': 20000, 'torque': 20000}
+Saved: saved_final_runs/safeppo_seed_89250.pkl
+Running SafePPO | seed=654566
+Raw training data lengths: {'training_step': 51200, 'reward': 51200, 'theta': 51200, 'torque': 51200}
+Raw test data lengths: {'reward': 20000, 'theta': 20000, 'torque': 20000}
+Saved: saved_final_runs/safeppo_seed_654566.pkl
+Running SafePPO | seed=438875
+Raw training data lengths: {'training_step': 51200, 'reward': 51200, 'theta': 51200, 'torque': 51200}
+Raw test data lengths: {'reward': 20000, 'theta': 20000, 'torque': 20000}
+Saved: saved_final_runs/safeppo_seed_438875.pkl
+Running SafePPO | seed=433013
+Raw training data lengths: {'training_step': 51200, 'reward': 51200, 'theta': 51200, 'torque': 51200}
+Raw test data lengths: {'reward': 20000, 'theta': 20000, 'torque': 20000}
+Saved: saved_final_runs/safeppo_seed_433013.pkl
+Running SafePPO | seed=697366
+Raw training data lengths: {'training_step': 51200, 'reward': 51200, 'theta': 51200, 'torque': 51200}
+Raw test data lengths: {'reward': 20000, 'theta': 20000, 'torque': 20000}
+Saved: saved_final_runs/safeppo_seed_697366.pkl
+Running SafePPO | seed=94177
+Raw training data lengths: {'training_step': 51200, 'reward': 51200, 'theta': 51200, 'torque': 51200}
+Raw test data lengths: {'reward': 20000, 'theta': 20000, 'torque': 20000}
+Saved: saved_final_runs/safeppo_seed_94177.pkl
+Running SafePPO | seed=201469
+Raw training data lengths: {'training_step': 51200, 'reward': 51200, 'theta': 51200, 'torque': 51200}
+Raw test data lengths: {'reward': 20000, 'theta': 20000, 'torque': 20000}
+Saved: saved_final_runs/safeppo_seed_201469.pkl
+Running SafePPO | seed=858594
+Raw training data lengths: {'training_step': 51200, 'reward': 51200, 'theta': 51200, 'torque': 51200}
+Raw test data lengths: {'reward': 20000, 'theta': 20000, 'torque': 20000}
+Saved: saved_final_runs/safeppo_seed_858594.pkl

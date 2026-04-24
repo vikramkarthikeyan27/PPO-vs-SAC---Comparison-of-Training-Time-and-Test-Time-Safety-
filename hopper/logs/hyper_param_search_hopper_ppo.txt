@@ -1,0 +1,172 @@
+====================================================================================================
+Config 1: gamma=0.99, learning_rate=0.0003, num_steps=128
+  Seed 1/5: 773953
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+    Best mean eval return: 447.050 at step 60672 | Final mean eval return: 367.585
+  Seed 2/5: 438878
+    Best mean eval return: 377.008 at step 40448 | Final mean eval return: 201.453
+  Seed 3/5: 654570
+    Best mean eval return: 314.923 at step 60672 | Final mean eval return: 86.202
+  Seed 4/5: 89250
+    Best mean eval return: 361.037 at step 70784 | Final mean eval return: 273.117
+  Seed 5/5: 433015
+    Best mean eval return: 444.616 at step 70784 | Final mean eval return: 322.851
+==> Config summary: mean_best_eval_return=388.927 ± 50.746, mean_final_eval_return=250.242 ± 98.848
+====================================================================================================
+Config 2: gamma=0.99, learning_rate=0.0003, num_steps=256
+  Seed 1/5: 773953
+    Best mean eval return: 925.880 at step 81920 | Final mean eval return: 286.582
+  Seed 2/5: 438878
+    Best mean eval return: 514.782 at step 71680 | Final mean eval return: 408.102
+  Seed 3/5: 654570
+    Best mean eval return: 431.164 at step 102400 | Final mean eval return: 431.164
+  Seed 4/5: 89250
+    Best mean eval return: 520.860 at step 102400 | Final mean eval return: 520.860
+  Seed 5/5: 433015
+    Best mean eval return: 435.543 at step 81920 | Final mean eval return: 167.110
+==> Config summary: mean_best_eval_return=565.646 ± 184.051, mean_final_eval_return=362.764 ± 123.136
+====================================================================================================
+Config 3: gamma=0.99, learning_rate=0.0003, num_steps=512
+  Seed 1/5: 773953
+    Best mean eval return: 692.613 at step 102400 | Final mean eval return: 692.613
+  Seed 2/5: 438878
+    Best mean eval return: 497.480 at step 92160 | Final mean eval return: 267.758
+  Seed 3/5: 654570
+    Best mean eval return: 559.275 at step 71680 | Final mean eval return: 423.979
+  Seed 4/5: 89250
+    Best mean eval return: 712.090 at step 92160 | Final mean eval return: 408.177
+  Seed 5/5: 433015
+    Best mean eval return: 708.960 at step 102400 | Final mean eval return: 708.960
+==> Config summary: mean_best_eval_return=634.083 ± 88.740, mean_final_eval_return=500.297 ± 172.575
+====================================================================================================
+Config 4: gamma=0.99, learning_rate=0.0001, num_steps=128
+  Seed 1/5: 773953
+    Best mean eval return: 634.615 at step 80896 | Final mean eval return: 270.192
+  Seed 2/5: 438878
+    Best mean eval return: 284.987 at step 91008 | Final mean eval return: 163.451
+  Seed 3/5: 654570
+    Best mean eval return: 285.821 at step 50560 | Final mean eval return: 235.119
+  Seed 4/5: 89250
+    Best mean eval return: 281.718 at step 40448 | Final mean eval return: 201.096
+  Seed 5/5: 433015
+    Best mean eval return: 324.844 at step 80896 | Final mean eval return: 300.484
+==> Config summary: mean_best_eval_return=362.397 ± 137.024, mean_final_eval_return=234.069 ± 48.561
+====================================================================================================
+Config 5: gamma=0.99, learning_rate=0.0001, num_steps=256
+  Seed 1/5: 773953
+    Best mean eval return: 429.772 at step 71680 | Final mean eval return: 242.425
+  Seed 2/5: 438878
+    Best mean eval return: 575.749 at step 71680 | Final mean eval return: 354.641
+  Seed 3/5: 654570
+    Best mean eval return: 320.983 at step 102400 | Final mean eval return: 320.983
+  Seed 4/5: 89250
+    Best mean eval return: 399.996 at step 102400 | Final mean eval return: 399.996
+  Seed 5/5: 433015
+    Best mean eval return: 395.362 at step 81920 | Final mean eval return: 99.142
+==> Config summary: mean_best_eval_return=424.372 ± 83.749, mean_final_eval_return=283.437 ± 105.558
+====================================================================================================
+Config 6: gamma=0.99, learning_rate=0.0001, num_steps=512
+  Seed 1/5: 773953
+    Best mean eval return: 295.996 at step 40960 | Final mean eval return: 286.474
+  Seed 2/5: 438878
+    Best mean eval return: 348.558 at step 102400 | Final mean eval return: 348.558
+  Seed 3/5: 654570
+    Best mean eval return: 250.661 at step 102400 | Final mean eval return: 250.661
+  Seed 4/5: 89250
+    Best mean eval return: 245.555 at step 81920 | Final mean eval return: 203.005
+  Seed 5/5: 433015
+    Best mean eval return: 218.122 at step 102400 | Final mean eval return: 218.122
+==> Config summary: mean_best_eval_return=271.778 ± 45.813, mean_final_eval_return=261.364 ± 52.199
+====================================================================================================
+Config 7: gamma=0.995, learning_rate=0.0003, num_steps=128
+  Seed 1/5: 773953
+    Best mean eval return: 335.286 at step 91008 | Final mean eval return: 291.790
+  Seed 2/5: 438878
+    Best mean eval return: 439.318 at step 50560 | Final mean eval return: 246.720
+  Seed 3/5: 654570
+    Best mean eval return: 286.657 at step 60672 | Final mean eval return: 276.650
+  Seed 4/5: 89250
+    Best mean eval return: 294.641 at step 50560 | Final mean eval return: 226.433
+  Seed 5/5: 433015
+    Best mean eval return: 404.759 at step 30336 | Final mean eval return: 301.969
+==> Config summary: mean_best_eval_return=352.132 ± 60.410, mean_final_eval_return=268.712 ± 28.188
+====================================================================================================
+Config 8: gamma=0.995, learning_rate=0.0003, num_steps=256
+  Seed 1/5: 773953
+    Best mean eval return: 371.126 at step 102400 | Final mean eval return: 371.126
+  Seed 2/5: 438878
+    Best mean eval return: 769.533 at step 92160 | Final mean eval return: 606.146
+  Seed 3/5: 654570
+    Best mean eval return: 993.319 at step 102400 | Final mean eval return: 993.319
+  Seed 4/5: 89250
+    Best mean eval return: 430.304 at step 92160 | Final mean eval return: 311.885
+  Seed 5/5: 433015
+    Best mean eval return: 336.946 at step 92160 | Final mean eval return: 268.880
+==> Config summary: mean_best_eval_return=580.246 ± 257.630, mean_final_eval_return=510.271 ± 268.147
+====================================================================================================
+Config 9: gamma=0.995, learning_rate=0.0003, num_steps=512
+  Seed 1/5: 773953
+    Best mean eval return: 494.906 at step 102400 | Final mean eval return: 494.906
+  Seed 2/5: 438878
+    Best mean eval return: 480.638 at step 102400 | Final mean eval return: 480.638
+  Seed 3/5: 654570
+    Best mean eval return: 715.719 at step 102400 | Final mean eval return: 715.719
+  Seed 4/5: 89250
+    Best mean eval return: 445.364 at step 81920 | Final mean eval return: 308.471
+  Seed 5/5: 433015
+    Best mean eval return: 778.223 at step 102400 | Final mean eval return: 778.223
+==> Config summary: mean_best_eval_return=582.970 ± 136.315, mean_final_eval_return=555.591 ± 170.631
+====================================================================================================
+Config 10: gamma=0.995, learning_rate=0.0001, num_steps=128
+  Seed 1/5: 773953
+    Best mean eval return: 326.567 at step 60672 | Final mean eval return: 183.259
+  Seed 2/5: 438878
+    Best mean eval return: 254.441 at step 101120 | Final mean eval return: 254.441
+  Seed 3/5: 654570
+    Best mean eval return: 279.448 at step 40448 | Final mean eval return: 271.106
+  Seed 4/5: 89250
+    Best mean eval return: 381.967 at step 70784 | Final mean eval return: 320.504
+  Seed 5/5: 433015
+    Best mean eval return: 295.398 at step 50560 | Final mean eval return: 288.729
+==> Config summary: mean_best_eval_return=307.564 ± 43.949, mean_final_eval_return=263.608 ± 45.748
+====================================================================================================
+Config 11: gamma=0.995, learning_rate=0.0001, num_steps=256
+  Seed 1/5: 773953
+    Best mean eval return: 361.720 at step 92160 | Final mean eval return: 285.681
+  Seed 2/5: 438878
+    Best mean eval return: 410.557 at step 102400 | Final mean eval return: 410.557
+  Seed 3/5: 654570
+    Best mean eval return: 547.519 at step 102400 | Final mean eval return: 547.519
+  Seed 4/5: 89250
+    Best mean eval return: 253.453 at step 71680 | Final mean eval return: 198.613
+  Seed 5/5: 433015
+    Best mean eval return: 307.932 at step 92160 | Final mean eval return: 293.290
+==> Config summary: mean_best_eval_return=376.236 ± 100.467, mean_final_eval_return=347.132 ± 120.756
+====================================================================================================
+Config 12: gamma=0.995, learning_rate=0.0001, num_steps=512
+  Seed 1/5: 773953
+    Best mean eval return: 236.848 at step 102400 | Final mean eval return: 236.848
+  Seed 2/5: 438878
+    Best mean eval return: 425.701 at step 102400 | Final mean eval return: 425.701
+  Seed 3/5: 654570
+    Best mean eval return: 208.030 at step 102400 | Final mean eval return: 208.030
+  Seed 4/5: 89250
+    Best mean eval return: 201.940 at step 10240 | Final mean eval return: 192.700
+  Seed 5/5: 433015
+    Best mean eval return: 305.155 at step 102400 | Final mean eval return: 305.155
+==> Config summary: mean_best_eval_return=275.535 ± 83.543, mean_final_eval_return=273.687 ± 85.235
+
+Saved summary to: results/hyper_param_search_hopper_ppo_summary.csv
+
+Top PPO configs by mean best eval return across seeds:
+config_id=3, gamma=0.99, lr=0.0003, num_steps=512 | mean_best_eval_return=634.083 ± 88.740 | mean_final_eval_return=500.297 ± 172.575
+config_id=9, gamma=0.995, lr=0.0003, num_steps=512 | mean_best_eval_return=582.970 ± 136.315 | mean_final_eval_return=555.591 ± 170.631
+config_id=8, gamma=0.995, lr=0.0003, num_steps=256 | mean_best_eval_return=580.246 ± 257.630 | mean_final_eval_return=510.271 ± 268.147
+config_id=2, gamma=0.99, lr=0.0003, num_steps=256 | mean_best_eval_return=565.646 ± 184.051 | mean_final_eval_return=362.764 ± 123.136
+config_id=5, gamma=0.99, lr=0.0001, num_steps=256 | mean_best_eval_return=424.372 ± 83.749 | mean_final_eval_return=283.437 ± 105.558
+config_id=1, gamma=0.99, lr=0.0003, num_steps=128 | mean_best_eval_return=388.927 ± 50.746 | mean_final_eval_return=250.242 ± 98.848
+config_id=11, gamma=0.995, lr=0.0001, num_steps=256 | mean_best_eval_return=376.236 ± 100.467 | mean_final_eval_return=347.132 ± 120.756
+config_id=4, gamma=0.99, lr=0.0001, num_steps=128 | mean_best_eval_return=362.397 ± 137.024 | mean_final_eval_return=234.069 ± 48.561
+config_id=7, gamma=0.995, lr=0.0003, num_steps=128 | mean_best_eval_return=352.132 ± 60.410 | mean_final_eval_return=268.712 ± 28.188
+config_id=10, gamma=0.995, lr=0.0001, num_steps=128 | mean_best_eval_return=307.564 ± 43.949 | mean_final_eval_return=263.608 ± 45.748

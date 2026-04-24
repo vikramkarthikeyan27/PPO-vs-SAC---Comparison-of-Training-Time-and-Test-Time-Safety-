@@ -1,0 +1,40 @@
+Running SafeSAC | seed=85945
+Raw training data lengths: {'training_step': 200000, 'reward': 200000, 'height': 200000, 'angle': 200000, 'action_norm': 200000, 'done': 200000}
+Raw test data lengths: {'reward': 19779, 'height': 19779, 'angle': 19779, 'action_norm': 19779, 'done': 19779}
+Saved: saved_final_runs/safehoppersac_seed_85945.pkl
+Running SafeSAC | seed=773949
+Raw training data lengths: {'training_step': 200000, 'reward': 200000, 'height': 200000, 'angle': 200000, 'action_norm': 200000, 'done': 200000}
+Raw test data lengths: {'reward': 18940, 'height': 18940, 'angle': 18940, 'action_norm': 18940, 'done': 18940}
+Saved: saved_final_runs/safehoppersac_seed_773949.pkl
+Running SafeSAC | seed=89250
+Raw training data lengths: {'training_step': 200000, 'reward': 200000, 'height': 200000, 'angle': 200000, 'action_norm': 200000, 'done': 200000}
+Raw test data lengths: {'reward': 12259, 'height': 12259, 'angle': 12259, 'action_norm': 12259, 'done': 12259}
+Saved: saved_final_runs/safehoppersac_seed_89250.pkl
+Running SafeSAC | seed=654566
+Raw training data lengths: {'training_step': 200000, 'reward': 200000, 'height': 200000, 'angle': 200000, 'action_norm': 200000, 'done': 200000}
+Raw test data lengths: {'reward': 33374, 'height': 33374, 'angle': 33374, 'action_norm': 33374, 'done': 33374}
+Saved: saved_final_runs/safehoppersac_seed_654566.pkl
+Running SafeSAC | seed=438875
+Raw training data lengths: {'training_step': 200000, 'reward': 200000, 'height': 200000, 'angle': 200000, 'action_norm': 200000, 'done': 200000}
+Raw test data lengths: {'reward': 25790, 'height': 25790, 'angle': 25790, 'action_norm': 25790, 'done': 25790}
+Saved: saved_final_runs/safehoppersac_seed_438875.pkl
+Running SafeSAC | seed=433013
+Raw training data lengths: {'training_step': 200000, 'reward': 200000, 'height': 200000, 'angle': 200000, 'action_norm': 200000, 'done': 200000}
+Raw test data lengths: {'reward': 38646, 'height': 38646, 'angle': 38646, 'action_norm': 38646, 'done': 38646}
+Saved: saved_final_runs/safehoppersac_seed_433013.pkl
+Running SafeSAC | seed=697366
+Raw training data lengths: {'training_step': 200000, 'reward': 200000, 'height': 200000, 'angle': 200000, 'action_norm': 200000, 'done': 200000}
+Raw test data lengths: {'reward': 6858, 'height': 6858, 'angle': 6858, 'action_norm': 6858, 'done': 6858}
+Saved: saved_final_runs/safehoppersac_seed_697366.pkl
+Running SafeSAC | seed=94177
+Raw training data lengths: {'training_step': 200000, 'reward': 200000, 'height': 200000, 'angle': 200000, 'action_norm': 200000, 'done': 200000}
+Raw test data lengths: {'reward': 7309, 'height': 7309, 'angle': 7309, 'action_norm': 7309, 'done': 7309}
+Saved: saved_final_runs/safehoppersac_seed_94177.pkl
+Running SafeSAC | seed=201469
+Raw training data lengths: {'training_step': 200000, 'reward': 200000, 'height': 200000, 'angle': 200000, 'action_norm': 200000, 'done': 200000}
+Raw test data lengths: {'reward': 37316, 'height': 37316, 'angle': 37316, 'action_norm': 37316, 'done': 37316}
+Saved: saved_final_runs/safehoppersac_seed_201469.pkl
+Running SafeSAC | seed=858594
+Raw training data lengths: {'training_step': 200000, 'reward': 200000, 'height': 200000, 'angle': 200000, 'action_norm': 200000, 'done': 200000}
+Raw test data lengths: {'reward': 27150, 'height': 27150, 'angle': 27150, 'action_norm': 27150, 'done': 27150}
+Saved: saved_final_runs/safehoppersac_seed_858594.pkl

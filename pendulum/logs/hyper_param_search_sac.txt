@@ -1,0 +1,482 @@
+========================================================================================================================
+Config 1: gamma=0.9, lr=0.0003, batch_size=128, fill_buffer=1000
+  Seed 1/5: 773953
+    Best mean eval return: -193.509 at step 45000 | Final mean eval return: -280.197
+  Seed 2/5: 438878
+    Best mean eval return: -153.537 at step 40000 | Final mean eval return: -184.231
+  Seed 3/5: 654570
+    Best mean eval return: -223.085 at step 45000 | Final mean eval return: -235.879
+  Seed 4/5: 89250
+    Best mean eval return: -151.537 at step 50000 | Final mean eval return: -151.537
+  Seed 5/5: 433015
+    Best mean eval return: -218.172 at step 40000 | Final mean eval return: -232.573
+==> Config summary: mean_best_eval_return=-187.968 ± 30.623, mean_final_eval_return=-216.884 ± 44.614
+========================================================================================================================
+Config 2: gamma=0.9, lr=0.0003, batch_size=128, fill_buffer=5000
+  Seed 1/5: 773953
+    Best mean eval return: -209.760 at step 40000 | Final mean eval return: -232.884
+  Seed 2/5: 438878
+    Best mean eval return: -153.824 at step 45000 | Final mean eval return: -159.136
+  Seed 3/5: 654570
+    Best mean eval return: -245.010 at step 50000 | Final mean eval return: -245.010
+  Seed 4/5: 89250
+    Best mean eval return: -156.948 at step 30000 | Final mean eval return: -175.787
+  Seed 5/5: 433015
+    Best mean eval return: -169.638 at step 50000 | Final mean eval return: -169.638
+==> Config summary: mean_best_eval_return=-187.036 ± 35.180, mean_final_eval_return=-196.491 ± 35.281
+========================================================================================================================
+Config 3: gamma=0.9, lr=0.0003, batch_size=128, fill_buffer=10000
+  Seed 1/5: 773953
+    Best mean eval return: -197.070 at step 50000 | Final mean eval return: -197.070
+  Seed 2/5: 438878
+    Best mean eval return: -189.050 at step 45000 | Final mean eval return: -234.441
+  Seed 3/5: 654570
+    Best mean eval return: -171.550 at step 50000 | Final mean eval return: -171.550
+  Seed 4/5: 89250
+    Best mean eval return: -142.927 at step 45000 | Final mean eval return: -175.537
+  Seed 5/5: 433015
+    Best mean eval return: -207.415 at step 45000 | Final mean eval return: -208.919
+==> Config summary: mean_best_eval_return=-181.602 ± 22.618, mean_final_eval_return=-197.503 ± 23.026
+========================================================================================================================
+Config 4: gamma=0.9, lr=0.0003, batch_size=256, fill_buffer=1000
+  Seed 1/5: 773953
+    Best mean eval return: -172.205 at step 45000 | Final mean eval return: -184.582
+  Seed 2/5: 438878
+    Best mean eval return: -156.317 at step 40000 | Final mean eval return: -175.714
+  Seed 3/5: 654570
+    Best mean eval return: -162.975 at step 50000 | Final mean eval return: -162.975
+  Seed 4/5: 89250
+    Best mean eval return: -156.524 at step 50000 | Final mean eval return: -156.524
+  Seed 5/5: 433015
+    Best mean eval return: -157.545 at step 35000 | Final mean eval return: -213.182
+==> Config summary: mean_best_eval_return=-161.113 ± 6.055, mean_final_eval_return=-178.595 ± 19.857
+========================================================================================================================
+Config 5: gamma=0.9, lr=0.0003, batch_size=256, fill_buffer=5000
+  Seed 1/5: 773953
+    Best mean eval return: -169.030 at step 50000 | Final mean eval return: -169.030
+  Seed 2/5: 438878
+    Best mean eval return: -145.933 at step 45000 | Final mean eval return: -161.488
+  Seed 3/5: 654570
+    Best mean eval return: -214.644 at step 50000 | Final mean eval return: -214.644
+  Seed 4/5: 89250
+    Best mean eval return: -152.168 at step 30000 | Final mean eval return: -165.742
+  Seed 5/5: 433015
+    Best mean eval return: -163.751 at step 50000 | Final mean eval return: -163.751
+==> Config summary: mean_best_eval_return=-169.105 ± 24.192, mean_final_eval_return=-174.931 ± 20.010
+========================================================================================================================
+Config 6: gamma=0.9, lr=0.0003, batch_size=256, fill_buffer=10000
+  Seed 1/5: 773953
+    Best mean eval return: -197.378 at step 50000 | Final mean eval return: -197.378
+  Seed 2/5: 438878
+    Best mean eval return: -181.996 at step 45000 | Final mean eval return: -217.739
+  Seed 3/5: 654570
+    Best mean eval return: -166.431 at step 50000 | Final mean eval return: -166.431
+  Seed 4/5: 89250
+    Best mean eval return: -144.912 at step 45000 | Final mean eval return: -191.560
+  Seed 5/5: 433015
+    Best mean eval return: -197.823 at step 35000 | Final mean eval return: -213.488
+==> Config summary: mean_best_eval_return=-177.708 ± 20.063, mean_final_eval_return=-197.319 ± 18.252
+========================================================================================================================
+Config 7: gamma=0.9, lr=0.001, batch_size=128, fill_buffer=1000
+  Seed 1/5: 773953
+    Best mean eval return: -135.070 at step 45000 | Final mean eval return: -197.986
+  Seed 2/5: 438878
+    Best mean eval return: -174.197 at step 50000 | Final mean eval return: -174.197
+  Seed 3/5: 654570
+    Best mean eval return: -187.843 at step 50000 | Final mean eval return: -187.843
+  Seed 4/5: 89250
+    Best mean eval return: -159.842 at step 50000 | Final mean eval return: -159.842
+  Seed 5/5: 433015
+    Best mean eval return: -167.975 at step 35000 | Final mean eval return: -243.988
+==> Config summary: mean_best_eval_return=-164.985 ± 17.536, mean_final_eval_return=-192.771 ± 28.650
+========================================================================================================================
+Config 8: gamma=0.9, lr=0.001, batch_size=128, fill_buffer=5000
+  Seed 1/5: 773953
+    Best mean eval return: -181.988 at step 20000 | Final mean eval return: -227.151
+  Seed 2/5: 438878
+    Best mean eval return: -150.295 at step 45000 | Final mean eval return: -190.753
+  Seed 3/5: 654570
+    Best mean eval return: -161.206 at step 50000 | Final mean eval return: -161.206
+  Seed 4/5: 89250
+    Best mean eval return: -149.306 at step 30000 | Final mean eval return: -171.613
+  Seed 5/5: 433015
+    Best mean eval return: -145.206 at step 40000 | Final mean eval return: -155.948
+==> Config summary: mean_best_eval_return=-157.600 ± 13.293, mean_final_eval_return=-181.334 ± 25.815
+========================================================================================================================
+Config 9: gamma=0.9, lr=0.001, batch_size=128, fill_buffer=10000
+  Seed 1/5: 773953
+    Best mean eval return: -168.450 at step 30000 | Final mean eval return: -178.646
+  Seed 2/5: 438878
+    Best mean eval return: -191.272 at step 25000 | Final mean eval return: -221.901
+  Seed 3/5: 654570
+    Best mean eval return: -161.673 at step 50000 | Final mean eval return: -161.673
+  Seed 4/5: 89250
+    Best mean eval return: -142.112 at step 45000 | Final mean eval return: -178.063
+  Seed 5/5: 433015
+    Best mean eval return: -199.976 at step 50000 | Final mean eval return: -199.976
+==> Config summary: mean_best_eval_return=-172.697 ± 20.805, mean_final_eval_return=-188.052 ± 20.842
+========================================================================================================================
+Config 10: gamma=0.9, lr=0.001, batch_size=256, fill_buffer=1000
+  Seed 1/5: 773953
+    Best mean eval return: -144.959 at step 45000 | Final mean eval return: -190.982
+  Seed 2/5: 438878
+    Best mean eval return: -162.691 at step 40000 | Final mean eval return: -177.885
+  Seed 3/5: 654570
+    Best mean eval return: -171.361 at step 50000 | Final mean eval return: -171.361
+  Seed 4/5: 89250
+    Best mean eval return: -169.340 at step 50000 | Final mean eval return: -169.340
+  Seed 5/5: 433015
+    Best mean eval return: -175.667 at step 35000 | Final mean eval return: -234.974
+==> Config summary: mean_best_eval_return=-164.804 ± 10.769, mean_final_eval_return=-188.908 ± 24.243
+========================================================================================================================
+Config 11: gamma=0.9, lr=0.001, batch_size=256, fill_buffer=5000
+  Seed 1/5: 773953
+    Best mean eval return: -161.837 at step 40000 | Final mean eval return: -174.260
+  Seed 2/5: 438878
+    Best mean eval return: -160.426 at step 45000 | Final mean eval return: -190.403
+  Seed 3/5: 654570
+    Best mean eval return: -171.185 at step 50000 | Final mean eval return: -171.185
+  Seed 4/5: 89250
+    Best mean eval return: -167.370 at step 45000 | Final mean eval return: -217.242
+  Seed 5/5: 433015
+    Best mean eval return: -161.899 at step 30000 | Final mean eval return: -181.788
+==> Config summary: mean_best_eval_return=-164.543 ± 4.084, mean_final_eval_return=-186.976 ± 16.527
+========================================================================================================================
+Config 12: gamma=0.9, lr=0.001, batch_size=256, fill_buffer=10000
+  Seed 1/5: 773953
+    Best mean eval return: -175.214 at step 30000 | Final mean eval return: -175.347
+  Seed 2/5: 438878
+    Best mean eval return: -182.770 at step 25000 | Final mean eval return: -208.269
+  Seed 3/5: 654570
+    Best mean eval return: -160.306 at step 50000 | Final mean eval return: -160.306
+  Seed 4/5: 89250
+    Best mean eval return: -149.843 at step 45000 | Final mean eval return: -223.033
+  Seed 5/5: 433015
+    Best mean eval return: -175.785 at step 45000 | Final mean eval return: -195.720
+==> Config summary: mean_best_eval_return=-168.784 ± 11.972, mean_final_eval_return=-192.535 ± 22.459
+========================================================================================================================
+Config 13: gamma=0.95, lr=0.0003, batch_size=128, fill_buffer=1000
+  Seed 1/5: 773953
+    Best mean eval return: -119.760 at step 45000 | Final mean eval return: -152.123
+  Seed 2/5: 438878
+    Best mean eval return: -151.019 at step 40000 | Final mean eval return: -159.833
+  Seed 3/5: 654570
+    Best mean eval return: -150.543 at step 50000 | Final mean eval return: -150.543
+  Seed 4/5: 89250
+    Best mean eval return: -146.121 at step 50000 | Final mean eval return: -146.121
+  Seed 5/5: 433015
+    Best mean eval return: -149.393 at step 35000 | Final mean eval return: -199.473
+==> Config summary: mean_best_eval_return=-143.367 ± 11.927, mean_final_eval_return=-161.619 ± 19.438
+========================================================================================================================
+Config 14: gamma=0.95, lr=0.0003, batch_size=128, fill_buffer=5000
+  Seed 1/5: 773953
+    Best mean eval return: -157.267 at step 50000 | Final mean eval return: -157.267
+  Seed 2/5: 438878
+    Best mean eval return: -142.936 at step 45000 | Final mean eval return: -151.543
+  Seed 3/5: 654570
+    Best mean eval return: -153.922 at step 50000 | Final mean eval return: -153.922
+  Seed 4/5: 89250
+    Best mean eval return: -144.821 at step 30000 | Final mean eval return: -151.450
+  Seed 5/5: 433015
+    Best mean eval return: -167.296 at step 40000 | Final mean eval return: -197.929
+==> Config summary: mean_best_eval_return=-153.248 ± 8.847, mean_final_eval_return=-162.422 ± 17.879
+========================================================================================================================
+Config 15: gamma=0.95, lr=0.0003, batch_size=128, fill_buffer=10000
+  Seed 1/5: 773953
+    Best mean eval return: -165.965 at step 50000 | Final mean eval return: -165.965
+  Seed 2/5: 438878
+    Best mean eval return: -220.016 at step 45000 | Final mean eval return: -257.462
+  Seed 3/5: 654570
+    Best mean eval return: -141.719 at step 45000 | Final mean eval return: -142.761
+  Seed 4/5: 89250
+    Best mean eval return: -134.262 at step 40000 | Final mean eval return: -178.649
+  Seed 5/5: 433015
+    Best mean eval return: -243.440 at step 45000 | Final mean eval return: -250.510
+==> Config summary: mean_best_eval_return=-181.081 ± 43.300, mean_final_eval_return=-199.070 ± 46.345
+========================================================================================================================
+Config 16: gamma=0.95, lr=0.0003, batch_size=256, fill_buffer=1000
+  Seed 1/5: 773953
+    Best mean eval return: -118.170 at step 45000 | Final mean eval return: -145.079
+  Seed 2/5: 438878
+    Best mean eval return: -143.002 at step 40000 | Final mean eval return: -156.400
+  Seed 3/5: 654570
+    Best mean eval return: -146.327 at step 50000 | Final mean eval return: -146.327
+  Seed 4/5: 89250
+    Best mean eval return: -146.522 at step 50000 | Final mean eval return: -146.522
+  Seed 5/5: 433015
+    Best mean eval return: -136.923 at step 35000 | Final mean eval return: -181.621
+==> Config summary: mean_best_eval_return=-138.189 ± 10.594, mean_final_eval_return=-155.190 ± 13.827
+========================================================================================================================
+Config 17: gamma=0.95, lr=0.0003, batch_size=256, fill_buffer=5000
+  Seed 1/5: 773953
+    Best mean eval return: -150.901 at step 50000 | Final mean eval return: -150.901
+  Seed 2/5: 438878
+    Best mean eval return: -131.061 at step 45000 | Final mean eval return: -149.341
+  Seed 3/5: 654570
+    Best mean eval return: -145.723 at step 50000 | Final mean eval return: -145.723
+  Seed 4/5: 89250
+    Best mean eval return: -137.331 at step 30000 | Final mean eval return: -147.226
+  Seed 5/5: 433015
+    Best mean eval return: -173.598 at step 40000 | Final mean eval return: -248.298
+==> Config summary: mean_best_eval_return=-147.723 ± 14.623, mean_final_eval_return=-168.298 ± 40.039
+========================================================================================================================
+Config 18: gamma=0.95, lr=0.0003, batch_size=256, fill_buffer=10000
+  Seed 1/5: 773953
+    Best mean eval return: -190.486 at step 30000 | Final mean eval return: -201.508
+  Seed 2/5: 438878
+    Best mean eval return: -165.307 at step 45000 | Final mean eval return: -181.885
+  Seed 3/5: 654570
+    Best mean eval return: -140.682 at step 45000 | Final mean eval return: -279.401
+  Seed 4/5: 89250
+    Best mean eval return: -133.121 at step 40000 | Final mean eval return: -150.957
+  Seed 5/5: 433015
+    Best mean eval return: -177.720 at step 45000 | Final mean eval return: -187.272
+==> Config summary: mean_best_eval_return=-161.463 ± 21.710, mean_final_eval_return=-200.205 ± 42.900
+========================================================================================================================
+Config 19: gamma=0.95, lr=0.001, batch_size=128, fill_buffer=1000
+  Seed 1/5: 773953
+    Best mean eval return: -120.528 at step 45000 | Final mean eval return: -148.007
+  Seed 2/5: 438878
+    Best mean eval return: -144.546 at step 40000 | Final mean eval return: -163.038
+  Seed 3/5: 654570
+    Best mean eval return: -142.791 at step 50000 | Final mean eval return: -142.791
+  Seed 4/5: 89250
+    Best mean eval return: -146.232 at step 50000 | Final mean eval return: -146.232
+  Seed 5/5: 433015
+    Best mean eval return: -132.285 at step 35000 | Final mean eval return: -180.829
+==> Config summary: mean_best_eval_return=-137.276 ± 9.684, mean_final_eval_return=-156.180 ± 14.140
+========================================================================================================================
+Config 20: gamma=0.95, lr=0.001, batch_size=128, fill_buffer=5000
+  Seed 1/5: 773953
+    Best mean eval return: -145.237 at step 50000 | Final mean eval return: -145.237
+  Seed 2/5: 438878
+    Best mean eval return: -136.626 at step 45000 | Final mean eval return: -150.201
+  Seed 3/5: 654570
+    Best mean eval return: -123.705 at step 20000 | Final mean eval return: -139.096
+  Seed 4/5: 89250
+    Best mean eval return: -132.352 at step 30000 | Final mean eval return: -153.643
+  Seed 5/5: 433015
+    Best mean eval return: -126.857 at step 30000 | Final mean eval return: -148.742
+==> Config summary: mean_best_eval_return=-132.955 ± 7.582, mean_final_eval_return=-147.384 ± 4.945
+========================================================================================================================
+Config 21: gamma=0.95, lr=0.001, batch_size=128, fill_buffer=10000
+  Seed 1/5: 773953
+    Best mean eval return: -134.300 at step 40000 | Final mean eval return: -153.270
+  Seed 2/5: 438878
+    Best mean eval return: -151.942 at step 20000 | Final mean eval return: -182.449
+  Seed 3/5: 654570
+    Best mean eval return: -139.211 at step 50000 | Final mean eval return: -139.211
+  Seed 4/5: 89250
+    Best mean eval return: -135.340 at step 45000 | Final mean eval return: -161.436
+  Seed 5/5: 433015
+    Best mean eval return: -140.048 at step 45000 | Final mean eval return: -147.410
+==> Config summary: mean_best_eval_return=-140.168 ± 6.282, mean_final_eval_return=-156.755 ± 14.761
+========================================================================================================================
+Config 22: gamma=0.95, lr=0.001, batch_size=256, fill_buffer=1000
+  Seed 1/5: 773953
+    Best mean eval return: -120.728 at step 45000 | Final mean eval return: -154.767
+  Seed 2/5: 438878
+    Best mean eval return: -141.829 at step 40000 | Final mean eval return: -161.560
+  Seed 3/5: 654570
+    Best mean eval return: -144.606 at step 50000 | Final mean eval return: -144.606
+  Seed 4/5: 89250
+    Best mean eval return: -144.478 at step 20000 | Final mean eval return: -147.298
+  Seed 5/5: 433015
+    Best mean eval return: -135.239 at step 35000 | Final mean eval return: -174.395
+==> Config summary: mean_best_eval_return=-137.376 ± 8.992, mean_final_eval_return=-156.525 ± 10.724
+========================================================================================================================
+Config 23: gamma=0.95, lr=0.001, batch_size=256, fill_buffer=5000
+  Seed 1/5: 773953
+    Best mean eval return: -138.115 at step 20000 | Final mean eval return: -148.195
+  Seed 2/5: 438878
+    Best mean eval return: -136.840 at step 45000 | Final mean eval return: -142.819
+  Seed 3/5: 654570
+    Best mean eval return: -125.402 at step 20000 | Final mean eval return: -141.448
+  Seed 4/5: 89250
+    Best mean eval return: -133.296 at step 30000 | Final mean eval return: -153.374
+  Seed 5/5: 433015
+    Best mean eval return: -130.284 at step 30000 | Final mean eval return: -155.143
+==> Config summary: mean_best_eval_return=-132.788 ± 4.602, mean_final_eval_return=-148.196 ± 5.468
+========================================================================================================================
+Config 24: gamma=0.95, lr=0.001, batch_size=256, fill_buffer=10000
+  Seed 1/5: 773953
+    Best mean eval return: -128.334 at step 40000 | Final mean eval return: -154.193
+  Seed 2/5: 438878
+    Best mean eval return: -148.714 at step 20000 | Final mean eval return: -182.237
+  Seed 3/5: 654570
+    Best mean eval return: -139.644 at step 50000 | Final mean eval return: -139.644
+  Seed 4/5: 89250
+    Best mean eval return: -134.336 at step 45000 | Final mean eval return: -155.343
+  Seed 5/5: 433015
+    Best mean eval return: -166.745 at step 50000 | Final mean eval return: -166.745
+==> Config summary: mean_best_eval_return=-143.555 ± 13.389, mean_final_eval_return=-159.632 ± 14.206
+========================================================================================================================
+Config 25: gamma=0.99, lr=0.0003, batch_size=128, fill_buffer=1000
+  Seed 1/5: 773953
+    Best mean eval return: -116.901 at step 45000 | Final mean eval return: -155.176
+  Seed 2/5: 438878
+    Best mean eval return: -837.981 at step 15000 | Final mean eval return: -940.188
+  Seed 3/5: 654570
+    Best mean eval return: -472.206 at step 50000 | Final mean eval return: -472.206
+  Seed 4/5: 89250
+    Best mean eval return: -177.424 at step 50000 | Final mean eval return: -177.424
+  Seed 5/5: 433015
+    Best mean eval return: -940.464 at step 5000 | Final mean eval return: -1000.902
+==> Config summary: mean_best_eval_return=-508.995 ± 334.493, mean_final_eval_return=-549.179 ± 362.300
+========================================================================================================================
+Config 26: gamma=0.99, lr=0.0003, batch_size=128, fill_buffer=5000
+  Seed 1/5: 773953
+    Best mean eval return: -161.266 at step 50000 | Final mean eval return: -161.266
+  Seed 2/5: 438878
+    Best mean eval return: -866.499 at step 50000 | Final mean eval return: -866.499
+  Seed 3/5: 654570
+    Best mean eval return: -254.944 at step 50000 | Final mean eval return: -254.944
+  Seed 4/5: 89250
+    Best mean eval return: -143.167 at step 50000 | Final mean eval return: -143.167
+  Seed 5/5: 433015
+    Best mean eval return: -873.530 at step 20000 | Final mean eval return: -1031.483
+==> Config summary: mean_best_eval_return=-459.881 ± 337.023, mean_final_eval_return=-491.472 ± 379.092
+========================================================================================================================
+Config 27: gamma=0.99, lr=0.0003, batch_size=128, fill_buffer=10000
+  Seed 1/5: 773953
+    Best mean eval return: -199.257 at step 50000 | Final mean eval return: -199.257
+  Seed 2/5: 438878
+    Best mean eval return: -890.682 at step 50000 | Final mean eval return: -890.682
+  Seed 3/5: 654570
+    Best mean eval return: -468.312 at step 40000 | Final mean eval return: -636.751
+  Seed 4/5: 89250
+    Best mean eval return: -157.298 at step 45000 | Final mean eval return: -171.307
+  Seed 5/5: 433015
+    Best mean eval return: -898.327 at step 20000 | Final mean eval return: -1072.548
+==> Config summary: mean_best_eval_return=-522.775 ± 321.745, mean_final_eval_return=-594.109 ± 361.483
+========================================================================================================================
+Config 28: gamma=0.99, lr=0.0003, batch_size=256, fill_buffer=1000
+  Seed 1/5: 773953
+    Best mean eval return: -121.905 at step 45000 | Final mean eval return: -145.798
+  Seed 2/5: 438878
+    Best mean eval return: -734.515 at step 50000 | Final mean eval return: -734.515
+  Seed 3/5: 654570
+    Best mean eval return: -149.079 at step 50000 | Final mean eval return: -149.079
+  Seed 4/5: 89250
+    Best mean eval return: -142.656 at step 50000 | Final mean eval return: -142.656
+  Seed 5/5: 433015
+    Best mean eval return: -301.809 at step 50000 | Final mean eval return: -301.809
+==> Config summary: mean_best_eval_return=-289.993 ± 231.326, mean_final_eval_return=-294.771 ± 228.027
+========================================================================================================================
+Config 29: gamma=0.99, lr=0.0003, batch_size=256, fill_buffer=5000
+  Seed 1/5: 773953
+    Best mean eval return: -154.581 at step 50000 | Final mean eval return: -154.581
+  Seed 2/5: 438878
+    Best mean eval return: -855.200 at step 15000 | Final mean eval return: -880.237
+  Seed 3/5: 654570
+    Best mean eval return: -137.163 at step 50000 | Final mean eval return: -137.163
+  Seed 4/5: 89250
+    Best mean eval return: -127.912 at step 30000 | Final mean eval return: -142.708
+  Seed 5/5: 433015
+    Best mean eval return: -184.184 at step 35000 | Final mean eval return: -192.532
+==> Config summary: mean_best_eval_return=-291.808 ± 282.348, mean_final_eval_return=-301.444 ± 290.041
+========================================================================================================================
+Config 30: gamma=0.99, lr=0.0003, batch_size=256, fill_buffer=10000
+  Seed 1/5: 773953
+    Best mean eval return: -193.830 at step 50000 | Final mean eval return: -193.830
+  Seed 2/5: 438878
+    Best mean eval return: -915.394 at step 45000 | Final mean eval return: -1061.376
+  Seed 3/5: 654570
+    Best mean eval return: -169.966 at step 50000 | Final mean eval return: -169.966
+  Seed 4/5: 89250
+    Best mean eval return: -133.338 at step 45000 | Final mean eval return: -161.850
+  Seed 5/5: 433015
+    Best mean eval return: -687.241 at step 50000 | Final mean eval return: -687.241
+==> Config summary: mean_best_eval_return=-419.954 ± 320.212, mean_final_eval_return=-454.852 ± 362.497
+========================================================================================================================
+Config 31: gamma=0.99, lr=0.001, batch_size=128, fill_buffer=1000
+  Seed 1/5: 773953
+    Best mean eval return: -117.446 at step 45000 | Final mean eval return: -138.356
+  Seed 2/5: 438878
+    Best mean eval return: -137.774 at step 40000 | Final mean eval return: -152.572
+  Seed 3/5: 654570
+    Best mean eval return: -139.075 at step 50000 | Final mean eval return: -139.075
+  Seed 4/5: 89250
+    Best mean eval return: -139.826 at step 20000 | Final mean eval return: -143.733
+  Seed 5/5: 433015
+    Best mean eval return: -145.656 at step 40000 | Final mean eval return: -178.697
+==> Config summary: mean_best_eval_return=-135.955 ± 9.641, mean_final_eval_return=-150.487 ± 14.988
+========================================================================================================================
+Config 32: gamma=0.99, lr=0.001, batch_size=128, fill_buffer=5000
+  Seed 1/5: 773953
+    Best mean eval return: -140.393 at step 50000 | Final mean eval return: -140.393
+  Seed 2/5: 438878
+    Best mean eval return: -127.615 at step 45000 | Final mean eval return: -137.629
+  Seed 3/5: 654570
+    Best mean eval return: -120.648 at step 20000 | Final mean eval return: -137.358
+  Seed 4/5: 89250
+    Best mean eval return: -124.570 at step 30000 | Final mean eval return: -142.696
+  Seed 5/5: 433015
+    Best mean eval return: -140.354 at step 30000 | Final mean eval return: -146.190
+==> Config summary: mean_best_eval_return=-130.716 ± 8.189, mean_final_eval_return=-140.853 ± 3.308
+========================================================================================================================
+Config 33: gamma=0.99, lr=0.001, batch_size=128, fill_buffer=10000
+  Seed 1/5: 773953
+    Best mean eval return: -136.544 at step 40000 | Final mean eval return: -150.424
+  Seed 2/5: 438878
+    Best mean eval return: -139.502 at step 25000 | Final mean eval return: -170.810
+  Seed 3/5: 654570
+    Best mean eval return: -123.806 at step 50000 | Final mean eval return: -123.806
+  Seed 4/5: 89250
+    Best mean eval return: -129.174 at step 45000 | Final mean eval return: -152.025
+  Seed 5/5: 433015
+    Best mean eval return: -136.252 at step 45000 | Final mean eval return: -143.688
+==> Config summary: mean_best_eval_return=-133.056 ± 5.737, mean_final_eval_return=-148.151 ± 15.141
+========================================================================================================================
+Config 34: gamma=0.99, lr=0.001, batch_size=256, fill_buffer=1000
+  Seed 1/5: 773953
+    Best mean eval return: -116.867 at step 45000 | Final mean eval return: -147.106
+  Seed 2/5: 438878
+    Best mean eval return: -135.871 at step 15000 | Final mean eval return: -148.176
+  Seed 3/5: 654570
+    Best mean eval return: -134.437 at step 50000 | Final mean eval return: -134.437
+  Seed 4/5: 89250
+    Best mean eval return: -139.602 at step 20000 | Final mean eval return: -139.727
+  Seed 5/5: 433015
+    Best mean eval return: -128.575 at step 35000 | Final mean eval return: -170.436
+==> Config summary: mean_best_eval_return=-131.071 ± 7.939, mean_final_eval_return=-147.976 ± 12.301
+========================================================================================================================
+Config 35: gamma=0.99, lr=0.001, batch_size=256, fill_buffer=5000
+  Seed 1/5: 773953
+    Best mean eval return: -143.877 at step 40000 | Final mean eval return: -152.489
+  Seed 2/5: 438878
+    Best mean eval return: -128.185 at step 45000 | Final mean eval return: -137.377
+  Seed 3/5: 654570
+    Best mean eval return: -121.274 at step 20000 | Final mean eval return: -133.978
+  Seed 4/5: 89250
+    Best mean eval return: -128.726 at step 30000 | Final mean eval return: -142.320
+  Seed 5/5: 433015
+    Best mean eval return: -124.452 at step 30000 | Final mean eval return: -145.375
+==> Config summary: mean_best_eval_return=-129.303 ± 7.771, mean_final_eval_return=-142.308 ± 6.431
+========================================================================================================================
+Config 36: gamma=0.99, lr=0.001, batch_size=256, fill_buffer=10000
+  Seed 1/5: 773953
+    Best mean eval return: -132.510 at step 40000 | Final mean eval return: -152.598
+  Seed 2/5: 438878
+    Best mean eval return: -130.413 at step 25000 | Final mean eval return: -176.125
+  Seed 3/5: 654570
+    Best mean eval return: -120.579 at step 50000 | Final mean eval return: -120.579
+  Seed 4/5: 89250
+    Best mean eval return: -129.326 at step 45000 | Final mean eval return: -145.084
+  Seed 5/5: 433015
+    Best mean eval return: -149.439 at step 50000 | Final mean eval return: -149.439
+==> Config summary: mean_best_eval_return=-132.453 ± 9.418, mean_final_eval_return=-148.765 ± 17.730
+
+Saved summary to: results/hyper_param_search_sac_summary_remaining.csv
+
+Top 10 configs by mean best eval return across seeds:
+config_id=35, gamma=0.99, lr=0.001, batch_size=256, fill_buffer=5000 | mean_best_eval_return=-129.303 ± 7.771 | mean_final_eval_return=-142.308 ± 6.431 |
+config_id=32, gamma=0.99, lr=0.001, batch_size=128, fill_buffer=5000 | mean_best_eval_return=-130.716 ± 8.189 | mean_final_eval_return=-140.853 ± 3.308 |
+config_id=34, gamma=0.99, lr=0.001, batch_size=256, fill_buffer=1000 | mean_best_eval_return=-131.071 ± 7.939 | mean_final_eval_return=-147.976 ± 12.301 |
+config_id=36, gamma=0.99, lr=0.001, batch_size=256, fill_buffer=10000 | mean_best_eval_return=-132.453 ± 9.418 | mean_final_eval_return=-148.765 ± 17.730 |
+config_id=23, gamma=0.95, lr=0.001, batch_size=256, fill_buffer=5000 | mean_best_eval_return=-132.788 ± 4.602 | mean_final_eval_return=-148.196 ± 5.468 |
+config_id=20, gamma=0.95, lr=0.001, batch_size=128, fill_buffer=5000 | mean_best_eval_return=-132.955 ± 7.582 | mean_final_eval_return=-147.384 ± 4.945 |
+config_id=33, gamma=0.99, lr=0.001, batch_size=128, fill_buffer=10000 | mean_best_eval_return=-133.056 ± 5.737 | mean_final_eval_return=-148.151 ± 15.141 |
+config_id=31, gamma=0.99, lr=0.001, batch_size=128, fill_buffer=1000 | mean_best_eval_return=-135.955 ± 9.641 | mean_final_eval_return=-150.487 ± 14.988 |
+config_id=19, gamma=0.95, lr=0.001, batch_size=128, fill_buffer=1000 | mean_best_eval_return=-137.276 ± 9.684 | mean_final_eval_return=-156.180 ± 14.140 |
+config_id=22, gamma=0.95, lr=0.001, batch_size=256, fill_buffer=1000 | mean_best_eval_return=-137.376 ± 8.992 | mean_final_eval_return=-156.525 ± 10.724 |
